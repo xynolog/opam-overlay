@@ -1,0 +1,49 @@
+name: Archives
+
+# Each asset an opam file's src names is uploaded to the archives release,
+# fetched from opam's archive cache by the checksum the asset is named by,
+# and refused when its bytes have another checksum.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archives
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    name: Every named asset is in the archives release
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: The archives release exists
+        run: |
+          gh release view archives >/dev/null 2>&1 ||
+            gh release create archives --title 'Third-party archives' \
+              --notes 'Unmodified upstream source archives, each under its own licenses: see NOTICE.md.'
+
+      - name: Upload each asset the release lacks
+        run: |
+          present="$(gh release view archives --json assets --jq '.assets[].name')"
+          grep -ho "/releases/download/archives/[^\"]*" packages/*/*/opam | sed 's#.*/##' | sort -u |
+          while read -r asset; do
+            if grep -qxF "$asset" <<<"$present"; then
+              echo "$asset is in the release"
+              continue
+            fi
+            kind="${asset%%-*}"
+            rest="${asset#*-}"
+            digest="${rest%%.*}"
+            curl --fail --silent --show-error --location --output "$RUNNER_TEMP/$asset" \
+              "https://opam.ocaml.org/cache/$kind/${digest:0:2}/$digest"
+            echo "$digest  $RUNNER_TEMP/$asset" | "${kind}sum" --check --strict
+            gh release upload archives "$RUNNER_TEMP/$asset"
+          done
