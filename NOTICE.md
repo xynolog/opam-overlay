@@ -13,8 +13,8 @@ each with only its url's src rewritten. xynolog/build-tools'
 |---|---|---|
 | `sha256-865692630c07c3ab87c66cdfc2734c0fdfc9c34a57f8e89ffec7c7d15e7a70fa.tbz` | https://erratique.ch/software/astring/releases/astring-0.8.5.tbz | astring.0.8.5: ISC |
 | `sha512-77416442448462fb316b9b64ec213038153e82c6de030d511838a15bb13b80700598c1bcfae1c90ef766d4f42c9bf5dcf231eeff23709558246d7946962858cc.tbz` | https://erratique.ch/software/bos/releases/bos-0.3.0.tbz | bos.0.3.0: ISC |
-| `sha512-cdc338ae2e56a72b7c75dae9564c57cca4e1fbfac454aabbf8303fcb612346284aede5984dfde7e8a7a496cc870bbd57ddf28cab3a38667279b31657f85c15dd.tbz` | https://erratique.ch/software/cmdliner/releases/cmdliner-2.1.1.tbz | cmdliner.2.1.1: ISC |
-| `sha512-147bde60a96191f5f0090842df37a12509d78cf6e9dda482fbd000f61215c3d12115854fc331ae39009f26948d6d527187adade160e7ab27a6c4f0d8b324490a.tar.gz` | https://gitlab.inria.fr/fpottier/fix/-/archive/20250919/archive.tar.gz | fix.20250919: LGPL-2.0-only |
+| `sha512-6cc3c116d748d3f97f9a0b2f06ee645df9c09d2042b73d8f8114a5cb030ce99a2149acda6cc0886e0a3f7776152b50f49337fdf5603a387acb2b6a85b8c5bccf.tbz` | https://erratique.ch/software/cmdliner/releases/cmdliner-2.1.2.tbz | cmdliner.2.1.2: ISC |
+| `sha512-ff47c6a6de992e718e1eae1364dd7c4cc4297cec4f6575d675dee0f4a80b79f413235df9467ecd29be2b6884c43b4410b129f5f2d0bc9919022a19901e0f3028.tar.gz` | https://gitlab.inria.fr/fpottier/fix/-/archive/20261126/archive.tar.gz | fix.20261126: LGPL-2.0-only WITH OCaml-LGPL-linking-exception |
 | `sha512-3f40155fc6a7315202e410585964307d63416c8001fd243667ed9d8d1a02b67deecacb25e9c2feb409c537bbdfb7817d91168de4ddd643532ff51d6c1c696a4a.tbz` | https://erratique.ch/software/fmt/releases/fmt-0.11.0.tbz | fmt.0.11.0: ISC |
 | `sha256-12b08ff192d037d9b6d69e9ca19d1d385184f20b3237c27231e437ac81ace70f.tbz` | https://erratique.ch/software/fpath/releases/fpath-0.7.3.tbz | fpath.0.7.3: ISC |
 | `sha256-6a00db1b12b6f55e1b2419f206fdfbaa669e14b51c78f8ac3cffa0a58897be83.tbz` | http://erratique.ch/software/hmap/releases/hmap-0.8.1.tbz | hmap.0.8.1: ISC |

@@ -28,11 +28,11 @@ README and archive workflow are maintained separately.
 
 For the package entries currently in this repository, the selected metadata
 source is [`ocaml/opam-repository` at
-`1e8ccc4347bd42cdf513d376cdad11075f385a8c`](https://github.com/ocaml/opam-repository/tree/1e8ccc4347bd42cdf513d376cdad11075f385a8c).
+`039fbab2f84a0055df2c0ff06cf9aed26749572a`](https://github.com/ocaml/opam-repository/tree/039fbab2f84a0055df2c0ff06cf9aed26749572a).
 Each checked-in entry matches its file at that revision except for the
 `url.src` value. The upstream repository states that its package metadata is
 CC0-1.0; see its [license statement at the pinned
-revision](https://github.com/ocaml/opam-repository/blob/1e8ccc4347bd42cdf513d376cdad11075f385a8c/README.md#license).
+revision](https://github.com/ocaml/opam-repository/blob/039fbab2f84a0055df2c0ff06cf9aed26749572a/README.md#license).
 `NOTICE.md` lists each upstream source archive and the package licenses that
 apply to it.
 
